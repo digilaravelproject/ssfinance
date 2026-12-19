@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light;
+
+  /* Primary - Deep Financial Navy (used for accents, headings, & crisp borders) */
+  --navy-950: #0a1628;
+  --navy-900: #0f213b;
+  --navy-800: #173054;
+  --navy-700: #22416d;
+
+  /* Secondary - Charcoal/Slate */
+  --slate-900: #0f172a;
+  --slate-800: #1e293b;
+  --slate-700: #334155;
+  --slate-600: #475569;
+
+  /* Accent - Refined Champagne Gold */
+  --gold-700: #8a6b1e;
+  --gold-600: #a8842a;
+  --gold-500: #c49d3b;
+  --gold-400: #d4b259;
+  --gold-300: #e2ca86;
+  --gold-200: #efe0b4;
+  --gold-100: #f7efd7;
+  --gold-50: #fbf7eb;
+
+  /* Metallic Silver */
+  --silver-500: #64748b;
+  --silver-400: #94a3b8;
+  --silver-300: #cbd5e1;
+  --silver-200: #e2e8f0;
+  --silver-100: #f1f5f9;
+
+  /* Pill secondary background */
+  --pill: #eef2f6;
+
+  /* Surface - Crisp Light Editorial Palette */
+  --paper: #ffffff;
+  --stone: #f5f7fa;
+  --mist: #edf2f7;
+
+  /* Text */
+  --ink: #0f172a;
+  --ink-2: #334155;
+  --ink-muted: #526277;
+  --on-dark: #f8fafc;
+  --on-dark-muted: #cbd5e1;
+
+  /* Semantic */
+  --line: rgba(15, 23, 42, 0.08);
+  --line-strong: rgba(15, 23, 42, 0.16);
+  --focus: #a8842a;
+
+  /* Glassmorphism (Light) */
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(15, 23, 42, 0.09);
+  --glass-blur: 18px;
+
+  /* Typography */
+  --font-display: "General Sans", "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "General Sans", "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Easing */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Radius */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-full: 9999px;
+
+  /* Shadows */
+  --shadow-gold: 0 14px 32px -10px rgba(168, 132, 42, 0.35);
+  --shadow-elevation-1: 0 2px 10px rgba(15, 23, 42, 0.05);
+  --shadow-elevation-2: 0 12px 30px -10px rgba(15, 23, 42, 0.09);
+  --shadow-elevation-3: 0 24px 48px -16px rgba(15, 23, 42, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

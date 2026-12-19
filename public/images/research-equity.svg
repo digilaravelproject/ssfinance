@@ -1,0 +1,28 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-eq" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e8eef5"/>
+    </linearGradient>
+    <linearGradient id="area-eq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c49d3b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#c49d3b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-eq)"/>
+  <g stroke="#0f213b" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="90" x2="640" y2="90"/>
+    <line x1="0" y1="180" x2="640" y2="180"/>
+    <line x1="0" y1="270" x2="640" y2="270"/>
+    <line x1="160" y1="0" x2="160" y2="360"/>
+    <line x1="320" y1="0" x2="320" y2="360"/>
+    <line x1="480" y1="0" x2="480" y2="360"/>
+  </g>
+  <path d="M40 270 L130 245 L210 258 L300 198 L390 210 L480 142 L600 105 L600 320 L40 320 Z" fill="url(#area-eq)"/>
+  <path d="M40 270 L130 245 L210 258 L300 198 L390 210 L480 142 L600 105" fill="none" stroke="#a8842a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 290 L130 275 L210 268 L300 240 L390 232 L480 195 L600 175" fill="none" stroke="#0f213b" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="480" cy="142" r="7" fill="#ffffff" stroke="#a8842a" stroke-width="3"/>
+  <circle cx="600" cy="105" r="7" fill="#0f213b"/>
+  <rect x="44" y="294" width="120" height="8" rx="4" fill="#0f213b" fill-opacity="0.12"/>
+  <rect x="176" y="294" width="72" height="8" rx="4" fill="#c49d3b" fill-opacity="0.35"/>
+</svg>

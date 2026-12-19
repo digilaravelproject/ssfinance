@@ -1,0 +1,158 @@
+export const company = {
+  name: "SSJ Finance & Securities Pvt. Ltd.",
+  shortName: "SSJ Finance",
+  tagline: "In your interest, always.",
+  established: 1996,
+  yearsExperience: 28,
+  cin: "U67120MH1996PTC104822",
+  address: {
+    corporate: {
+      line1: "1st Floor, Merchant Chamber",
+      line2: "Opp. Patkar Hall, 41 New Marine Lines",
+      city: "Mumbai",
+      pincode: "400020",
+      state: "Maharashtra",
+      country: "India",
+    },
+    registered: {
+      line1: "1st Floor, Surya Mahal",
+      line2: "5, Burjorji Bharucha Marg, Fort",
+      city: "Mumbai",
+      pincode: "400001",
+      state: "Maharashtra",
+      country: "India",
+    },
+  },
+  contact: {
+    tollFree: "1800 102 0077",
+    phone: ["+91-22-4300 8800", "+91-22-6701 8800", "022-43008837", "022-67018837"],
+    fax: ["+91-22-4300 8899", "+91-22-6701 8899"],
+    email: {
+      general: "customercare@ssjfinance.com",
+      grievances: "ig@ssjfinance.com",
+      eservices: "eservices@ssjfinance.com",
+      partners: "partner@ssjfinance.com",
+      depository: "dp@ssjfinance.com",
+      ipo: "ipo@ssjfinance.com",
+      mutualFund: "mf@ssjfinance.com",
+      nri: "investindia@ssjfinance.com",
+      careers: "career@ssjfinance.com",
+    },
+    sms: "SSJ to 56161",
+    businessHours: {
+      weekdays: "10:00 AM – 6:00 PM",
+      saturday: "10:00 AM – 3:00 PM (1st & 3rd)",
+    },
+  },
+  registrations: [
+    {
+      authority: "SEBI",
+      regNo: "INZ000178436",
+      type: "Stock Broker (NSE, BSE, CSE)",
+      entity: "SSJ Finance & Securities Pvt. Ltd.",
+    },
+    {
+      authority: "CDSL",
+      regNo: "IN-DP-109-2015",
+      type: "Depository Participant",
+      entity: "SSJ Finance & Securities Pvt. Ltd.",
+    },
+    {
+      authority: "AMFI",
+      regNo: "ARN 40860",
+      type: "Mutual Fund Distributor",
+      entity: "SSJ Finance & Securities Pvt. Ltd.",
+    },
+    {
+      authority: "SEBI",
+      regNo: "INH000001527",
+      type: "Research Analyst",
+      entity: "SSJ Finance & Securities Pvt. Ltd.",
+    },
+    {
+      authority: "BSE",
+      regNo: "5104",
+      type: "Research Analyst Enlistment",
+      entity: "SSJ Finance & Securities Pvt. Ltd.",
+    },
+    {
+      authority: "SEBI",
+      regNo: "INZ000013439",
+      type: "Stock Broker (MCX, NCDEX, NMCE)",
+      entity: "SSJ Commodities Pvt. Ltd.",
+    },
+  ],
+  subsidiary: {
+    name: "SSJ Commodities Pvt. Ltd.",
+    cin: "U51909MH2003PTC140481",
+    sebiReg: "INZ000013439",
+    exchanges: ["MCX", "NCDEX", "NMCE"],
+  },
+  disclosure:
+    "SSJ Finance & Securities Pvt. Ltd. informs that it trades in its proprietary account in NSE, BSE, and MCX. SSJ Commodities Pvt. Ltd. informs that it trades in its proprietary account in MCX.",
+  logoSymbolism:
+    "The ascending SSJ chain signifies the link between the company, clients, and employees; upward direction signifies growth; extension beyond the border symbolizes unbounded prosperity per Vaastu philosophy; green represents wealth and an ethical work environment.",
+  philosophy: {
+    cornerstones: ["Clients", "Business Associates", "Employees"],
+    values: [
+      "Respect for the Individual",
+      "Partnership",
+      "Striving for Excellence",
+      "Client Focus",
+      "Teamwork",
+      "Meritocracy",
+    ],
+  },
+  history: [
+    { year: 1987, event: "Founder Sureshchand S. Jain entered Indian equity bourses as a BSE member" },
+    { year: 1994, event: "Acquired NSE Clearing-cum-Trading membership at NSE's inception" },
+    { year: 1996, event: "SSJ Finance & Securities (P) Ltd. incorporated" },
+    { year: 1997, event: "Acquired BSE membership" },
+    { year: 2000, event: "BSE composite/dual member; acquired CSE membership and CDSL DP status" },
+    { year: 2001, event: "Added NSE Derivatives membership" },
+    { year: 2003, event: "SSJ Commodities acquired MCX and NCDEX memberships" },
+    { year: 2007, event: "SSJ Commodities acquired NMCE membership" },
+  ],
+  leadership: [
+    {
+      name: "Mr. Sureshchand S. Jain",
+      designation: "Founder-Promoter & Chairman",
+      experience: "45+ years in Equity and Commodity markets",
+      bio: "Leads trading and arbitrage activities including proprietary book. Started career with The Bombay Bullion Association and The Bombay Commodity Exchange Ltd.",
+    },
+    {
+      name: "Mr. Saurabh Jain",
+      designation: "Managing Director",
+      experience: "15+ years in Financial Services",
+      bio: "Chartered Accountant & MBA with experience across Audit & Consulting, Investment Banking, Equity Sales & Trading, Asset Management, and Investment Research.",
+    },
+    {
+      name: "Senior Management Team",
+      designation: "Leadership",
+      experience: "20+ years average",
+      bio: "Expertise in broking, trading, arbitrage, PE placement, project finance, currency swaps, and research.",
+    },
+  ],
+  branches: [
+    { state: "Maharashtra", cities: ["Mumbai", "Pune"], count: 2 },
+    { state: "Gujarat", cities: ["Ahmedabad", "Gandhinagar", "Mehsana", "Patan", "Surat", "Vadodara"], count: 6 },
+    { state: "Jharkhand", cities: ["Ranchi"], count: 1 },
+    { state: "Rajasthan", cities: ["Jaipur"], count: 1 },
+    { state: "Uttar Pradesh", cities: ["Kanpur", "Varanasi"], count: 2 },
+    { state: "West Bengal", cities: ["Kolkata"], count: 1 },
+  ],
+  technologyPartner: {
+    name: "C-MOTS InfoTech",
+    certifications: ["ISO 9001:2015", "ISO/IEC 27001:2022"],
+  },
+  chartingPartner: "TradingView",
+};
+
+export const stats = [
+  { label: "Years of Excellence", value: 28, suffix: "+" },
+  { label: "Branch Network", value: 13, suffix: "+" },
+  { label: "Cities Served", value: 13, suffix: "+" },
+  { label: "Registered Clients", value: 50000, suffix: "+", format: "compact" },
+  { label: "Business Associates", value: 200, suffix: "+" },
+  { label: "Exchanges Access", value: 7, suffix: "" },
+];
